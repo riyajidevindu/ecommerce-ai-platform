@@ -50,12 +50,9 @@ _override.tf.json
 .terraform.lock.hcl
 
 # Environment variables
-.env
-.env.*
 !.env.example
 
 # IDEs and editors
-.vscode/
 !.vscode/extensions.json
 .idea/
 *.swp
@@ -81,3 +78,4 @@ frontend/*.ntvs*
 frontend/*.njsproj
 frontend/*.sln
 frontend/*.sw?
+config.bat
